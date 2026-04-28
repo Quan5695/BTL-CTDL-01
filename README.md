@@ -170,5 +170,3 @@ Chương trình có sẵn 6 phiếu khám mẫu để test:
 - ✅ Menu chương trình hoàn chỉnh
 - ✅ Code sạch, có comment, tách file hợp lý
 - ✅ Tên biến/hàm bằng tiếng Việt (độc đáo)
-
-**Điểm ước tính: 10/10** 🎯
